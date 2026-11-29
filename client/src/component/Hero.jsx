@@ -15,7 +15,10 @@ const Hero = () => {
       <div className="absolute inset-0 bg-black/40" />
 
       <div className="relative z-10 w-full">
-        <p className="mt-6 inline-block rounded-full bg-sky-500/70 px-4 py-2">
+        <p className="mt-6 inline-block rounded-full px-4 py-2 ring-1 ring-inset ring-white/25
+          bg-[linear-gradient(110deg,#0c6959,#127264,#173f43,#0f665e,#086052)]
+          bg-size-[200%_100%] bg-right hover:bg-left
+          motion-safe:transition-[background-position] motion-safe:duration-500 motion-safe:ease-out">
           The Ultimate Hotel Experience
         </p>
 

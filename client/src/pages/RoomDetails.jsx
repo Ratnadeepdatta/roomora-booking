@@ -193,10 +193,23 @@ const RoomDetails = () => {
                 </div>
                 <button type='sunmit' className='bg-primary hover:bg-primary-dull active:scale-95
                 transition-all text-white rounded-md max-md:w-full max-md:mt-6 md:px-25 py-3 md:py-4 text-base cursor-pointer'>
-                    Book Now
+                    Check Availability
                 </button>
-
             </form>
+              {/* Common spacipication */}
+              <div className='mt-25 space-y-4'>
+                {roomsDummyData.map((spec, index)=>(
+                    <div key={index} className='flex flex-start gap-2'>
+                        <img src={spec.icon} alt={`${spec.title}-icon`} className='w-6.5' />
+                        <div>
+                            <p className='text-base'>{spec.title}</p>
+                            <p className='text-gray-500'>{spec.descriptions}</p>
+                        </div>
+
+                    </div>
+                ))}
+              </div>
+
         </div>
     )
 }

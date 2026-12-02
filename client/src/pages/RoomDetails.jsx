@@ -205,11 +205,27 @@ const RoomDetails = () => {
                             <p className='text-base'>{spec.title}</p>
                             <p className='text-gray-500'>{spec.descriptions}</p>
                         </div>
-
                     </div>
                 ))}
               </div>
+               <div className='max-w-3xl border-y border-gray-300 my-15 py-10 text-gray-500'>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate tempora blanditiis quos deleniti voluptatum vitae doloribus laborum beatae earum velit ad voluptatibus, neque labore cum nesciunt necessitatibus dolorum porro animi.</p>
+               </div>
 
+               {/* Hosted By */}
+               <div className='flex flex-col items-start gap-4'>
+                <div className='flex gap-4'> 
+                    <img src={room.hotel.owner.image} alt="Host" className='h-14 w-14 md:h-18 md:w-18 rounded-full' />
+                    <div>
+                        <p className='text-lg md:text-xl'>Hosted By {room.hotel.name}</p>
+                    </div>
+                    <div className='flex items-center mt-1'>
+                    <StatRating/>
+                    <p className='ml-2'>200 + reviews</p>
+                    </div>
+                </div>
+
+               </div>
         </div>
     )
 }
